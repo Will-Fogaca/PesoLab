@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PesoLab.Application/PesoLab.Application.csproj" />
+    <Project Path="src/PesoLab.Desktop/PesoLab.Desktop.csproj" />
+    <Project Path="src/PesoLab.Domain/PesoLab.Domain.csproj" />
+    <Project Path="src/PesoLab.Infrastructure/PesoLab.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PesoLab.Application.Tests/PesoLab.Application.Tests.csproj" />
+    <Project Path="tests/PesoLab.Domain.Tests/PesoLab.Domain.Tests.csproj" />
+    <Project Path="tests/PesoLab.Infrastructure.Tests/PesoLab.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>
